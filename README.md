@@ -1,6 +1,6 @@
 ### Hi, I'm Armaan
 
-I build full-stack apps and measure how they hold up in production. Recently I:
+I build full-stack apps and measure how they hold up in production. For my [paper-trading app](https://steakneggs.app) I:
 
 - [Reduced stock price ingestion lag by 99%](https://steakneggs.app/datacat/ingester) (41s → ~600ms) at market close
 - [Nearly quadrupled API throughput](https://steakneggs.app/datacat/load/http) (80 → 308 req/s) on the same 0.25vCPU task
